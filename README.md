@@ -38,5 +38,3 @@ Le projet suit les principes de séparation des préoccupations :
 3. Synchronisez le projet avec les fichiers Gradle.
 4. Lancez l'application sur un émulateur ou un appareil physique.
 
----
-*Projet développé dans le cadre d'une démonstration sur les ViewModels et LiveData.*
